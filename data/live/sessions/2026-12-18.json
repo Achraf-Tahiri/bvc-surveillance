@@ -1,0 +1,1795 @@
+{
+ "session_date": "2026-12-18",
+ "market_status": "Séance fermée",
+ "closed": true,
+ "indices": {
+  "MASI": {
+   "value": 16153.36,
+   "var_pct": -0.08
+  },
+  "MASI 20": {
+   "value": 1197.71,
+   "var_pct": -0.26
+  }
+ },
+ "capitalisation_mad": 942599191605.0,
+ "volume_global_mad": 546189582.0,
+ "quotes": [
+  {
+   "name": "AFMA",
+   "price": 1239.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "AFRIC INDUSTRIES",
+   "price": 323.15,
+   "var_pct": 0.02
+  },
+  {
+   "name": "AFRIQUIA GAZ",
+   "price": 3600.0,
+   "var_pct": 2.53
+  },
+  {
+   "name": "AGMA",
+   "price": 6700.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "AKDITAL",
+   "price": 976.2,
+   "var_pct": -0.59
+  },
+  {
+   "name": "ALLIANCES",
+   "price": 317.0,
+   "var_pct": -2.46
+  },
+  {
+   "name": "ALUMINIUM DU MAROC",
+   "price": 1834.0,
+   "var_pct": 0.22
+  },
+  {
+   "name": "ARADEI CAPITAL",
+   "price": 425.0,
+   "var_pct": 1.19
+  },
+  {
+   "name": "ATLANTASANAD",
+   "price": 110.0,
+   "var_pct": -0.99
+  },
+  {
+   "name": "ATTIJARIWAFA BANK",
+   "price": 665.0,
+   "var_pct": -0.46
+  },
+  {
+   "name": "AUTO HALL",
+   "price": 56.99,
+   "var_pct": -0.02
+  },
+  {
+   "name": "AUTO NEJMA",
+   "price": 6041.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "BALIMA",
+   "price": 199.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "BANK OF AFRICA",
+   "price": 179.9,
+   "var_pct": 0.11
+  },
+  {
+   "name": "BCP",
+   "price": 243.0,
+   "var_pct": -0.37
+  },
+  {
+   "name": "BMCI",
+   "price": 620.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "CARTIER SAADA",
+   "price": 18.0,
+   "var_pct": 0.28
+  },
+  {
+   "name": "CASH PLUS",
+   "price": 200.0,
+   "var_pct": -2.44
+  },
+  {
+   "name": "CDM",
+   "price": 905.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "CFG BANK",
+   "price": 190.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "CIH",
+   "price": 305.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "CIMENTS DU MAROC",
+   "price": 1270.0,
+   "var_pct": -0.39
+  },
+  {
+   "name": "CMGP GROUP",
+   "price": 243.0,
+   "var_pct": -1.42
+  },
+  {
+   "name": "COLORADO",
+   "price": 69.0,
+   "var_pct": -1.41
+  },
+  {
+   "name": "COSUMAR",
+   "price": 167.0,
+   "var_pct": -0.95
+  },
+  {
+   "name": "CTM",
+   "price": 770.0,
+   "var_pct": 2.38
+  },
+  {
+   "name": "DARI COUSPATE",
+   "price": 3742.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "DELATTRE LEVIVIER MAROC",
+   "price": 40.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "DELTA HOLDING",
+   "price": 43.0,
+   "var_pct": -3.97
+  },
+  {
+   "name": "DIAC SALAF",
+   "price": 26.25,
+   "var_pct": 0.0
+  },
+  {
+   "name": "DISTY TECHNOLOGIES",
+   "price": 337.1,
+   "var_pct": -0.9
+  },
+  {
+   "name": "DISWAY",
+   "price": 715.0,
+   "var_pct": -3.38
+  },
+  {
+   "name": "DOUJA PROM ADDOHA",
+   "price": 36.8,
+   "var_pct": -0.54
+  },
+  {
+   "name": "ENNAKL",
+   "price": 43.5,
+   "var_pct": -1.2
+  },
+  {
+   "name": "EQDOM",
+   "price": 1470.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "FENIE BROSSETTE",
+   "price": 270.1,
+   "var_pct": -1.78
+  },
+  {
+   "name": "HOLCIM MAROC",
+   "price": 1569.0,
+   "var_pct": -1.88
+  },
+  {
+   "name": "HPS",
+   "price": 500.0,
+   "var_pct": -2.55
+  },
+  {
+   "name": "IB MAROC.COM",
+   "price": 45.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "IMMORENTE INVEST",
+   "price": 91.69,
+   "var_pct": 0.13
+  },
+  {
+   "name": "INVOLYS",
+   "price": 99.99,
+   "var_pct": -6.29
+  },
+  {
+   "name": "ITISSALAT AL-MAGHRIB",
+   "price": 87.1,
+   "var_pct": 0.69
+  },
+  {
+   "name": "JET CONTRACTORS",
+   "price": 1350.0,
+   "var_pct": -1.82
+  },
+  {
+   "name": "JET ENERGY",
+   "price": 202.25,
+   "var_pct": -1.34
+  },
+  {
+   "name": "LABEL VIE GROUPE",
+   "price": 5020.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "LAPROPHAN",
+   "price": 323.0,
+   "var_pct": 0.94
+  },
+  {
+   "name": "LESIEUR CRISTAL",
+   "price": 250.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "M2M Group",
+   "price": 370.0,
+   "var_pct": -1.33
+  },
+  {
+   "name": "MAGHREB OXYGENE",
+   "price": 348.6,
+   "var_pct": -0.4
+  },
+  {
+   "name": "MAGHREBAIL",
+   "price": 881.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "MANAGEM",
+   "price": 1166.0,
+   "var_pct": 1.39
+  },
+  {
+   "name": "MAROC LEASING",
+   "price": 356.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "MED PAPER",
+   "price": 21.83,
+   "var_pct": 7.01
+  },
+  {
+   "name": "MICRODATA",
+   "price": 730.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "MINIERE TOUISSIT",
+   "price": 3935.0,
+   "var_pct": -1.58
+  },
+  {
+   "name": "MUTANDIS SCA",
+   "price": 221.6,
+   "var_pct": -0.63
+  },
+  {
+   "name": "OULMES",
+   "price": 1275.0,
+   "var_pct": 5.9
+  },
+  {
+   "name": "PROMOPHARM",
+   "price": 1465.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "REALISATIONS MECANIQUES",
+   "price": 416.1,
+   "var_pct": -0.93
+  },
+  {
+   "name": "REBAB COMPANY",
+   "price": 83.0,
+   "var_pct": 0.33
+  },
+  {
+   "name": "RESIDENCES DAR SAADA",
+   "price": 160.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "RISMA",
+   "price": 287.0,
+   "var_pct": -1.73
+  },
+  {
+   "name": "S.M MONETIQUE",
+   "price": 401.35,
+   "var_pct": -2.58
+  },
+  {
+   "name": "SALAFIN",
+   "price": 406.0,
+   "var_pct": -2.87
+  },
+  {
+   "name": "SAMIR",
+   "price": 127.8,
+   "var_pct": 0.0
+  },
+  {
+   "name": "SANLAM MAROC",
+   "price": 3200.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "SGTM",
+   "price": 564.0,
+   "var_pct": 4.64
+  },
+  {
+   "name": "SMI",
+   "price": 3125.0,
+   "var_pct": -9.99
+  },
+  {
+   "name": "SNEP",
+   "price": 240.0,
+   "var_pct": 7.0
+  },
+  {
+   "name": "SOCIETE DES BOISSONS DU MAROC",
+   "price": 1856.0,
+   "var_pct": -4.38
+  },
+  {
+   "name": "SODEP MARSA MAROC",
+   "price": 759.0,
+   "var_pct": 0.12
+  },
+  {
+   "name": "SONASID",
+   "price": 1780.0,
+   "var_pct": 0.56
+  },
+  {
+   "name": "SOTHEMA",
+   "price": 309.0,
+   "var_pct": -0.95
+  },
+  {
+   "name": "STOKVIS NORD AFRIQUE",
+   "price": 41.55,
+   "var_pct": -2.17
+  },
+  {
+   "name": "STROC INDUSTRIE",
+   "price": 124.45,
+   "var_pct": 2.85
+  },
+  {
+   "name": "T2S GROUP HOLDING",
+   "price": 182.3,
+   "var_pct": -3.03
+  },
+  {
+   "name": "TAQA MOROCCO",
+   "price": 1399.0,
+   "var_pct": 0.0
+  },
+  {
+   "name": "TGCC",
+   "price": 585.0,
+   "var_pct": 1.74
+  },
+  {
+   "name": "TOTALENERGIES MARKETING MAROC",
+   "price": 1186.0,
+   "var_pct": -3.58
+  },
+  {
+   "name": "UNIMER",
+   "price": 187.5,
+   "var_pct": 0.0
+  },
+  {
+   "name": "VICENNE",
+   "price": 270.0,
+   "var_pct": -2.17
+  },
+  {
+   "name": "WAFA ASSURANCE",
+   "price": 4952.0,
+   "var_pct": 0.49
+  },
+  {
+   "name": "ZELLIDJA",
+   "price": 250.0,
+   "var_pct": 4.17
+  }
+ ],
+ "tops": [
+  {
+   "kind": "volume",
+   "rank": 1,
+   "name": "ATTIJARIWAFA BANK",
+   "value": 75385690.0
+  },
+  {
+   "kind": "volume",
+   "rank": 2,
+   "name": "BCP",
+   "value": 29799254.0
+  },
+  {
+   "kind": "volume",
+   "rank": 3,
+   "name": "MANAGEM",
+   "value": 24615734.0
+  },
+  {
+   "kind": "volume",
+   "rank": 4,
+   "name": "LAPROPHAN",
+   "value": 22971748.0
+  },
+  {
+   "kind": "hausses",
+   "rank": 1,
+   "name": "MED PAPER",
+   "price": 21.83,
+   "value": 7.01
+  },
+  {
+   "kind": "hausses",
+   "rank": 2,
+   "name": "SNEP",
+   "price": 240.0,
+   "value": 7.0
+  },
+  {
+   "kind": "hausses",
+   "rank": 3,
+   "name": "OULMES",
+   "price": 1275.0,
+   "value": 5.9
+  },
+  {
+   "kind": "hausses",
+   "rank": 4,
+   "name": "SGTM",
+   "price": 564.0,
+   "value": 4.64
+  },
+  {
+   "kind": "baisses",
+   "rank": 1,
+   "name": "SMI",
+   "price": 3125.0,
+   "value": -9.99
+  },
+  {
+   "kind": "baisses",
+   "rank": 2,
+   "name": "INVOLYS",
+   "price": 99.99,
+   "value": -6.29
+  },
+  {
+   "kind": "baisses",
+   "rank": 3,
+   "name": "SOCIETE DES BOISSONS DU MAROC",
+   "price": 1856.0,
+   "value": -4.38
+  },
+  {
+   "kind": "baisses",
+   "rank": 4,
+   "name": "DELTA HOLDING",
+   "price": 43.0,
+   "value": -3.97
+  }
+ ],
+ "futures": [
+  {
+   "contract": "MASI20 FUTURE DEC26",
+   "price": 1197.7,
+   "var_pct": -0.26
+  },
+  {
+   "contract": "MASI20 FUTURE MAR27",
+   "price": 1194.6,
+   "var_pct": -0.28
+  },
+  {
+   "contract": "MASI20 FUTURE JUI27",
+   "price": 1191.9,
+   "var_pct": -0.3
+  },
+  {
+   "contract": "MASI20 FUTURE SEP27",
+   "price": 1189.7,
+   "var_pct": -0.97
+  }
+ ],
+ "communique_links": [
+  "/sites/default/files/pemetteur/2026-12/avis_cartier_saada_agm_09_01_27.pdf",
+  "/sites/default/files/pemetteur/2026-12/cp_cartier_saada_agoe_07_12_2026.pdf",
+  "/sites/default/files/pemetteur/2026-12/cp_cartier_saada_profit_warning.pdf",
+  "/sites/default/files/pemetteur/2026-12/cp_watec_visa_ammc_ipo.pdf"
+ ],
+ "api_session_status": "closed",
+ "stocks": [
+  {
+   "ticker": "ADH",
+   "status": "T",
+   "open": 36.75,
+   "high": 36.99,
+   "low": 36.6,
+   "last": 36.8,
+   "reference": 37,
+   "var_pct": -0.5405405405,
+   "volume_mad": 7291990.54,
+   "quantity": 198197,
+   "trades": 120,
+   "capitalisation_mad": 14813886147.2,
+   "shares": 402551254
+  },
+  {
+   "ticker": "ADI",
+   "status": "T",
+   "open": 317.05,
+   "high": 323.9,
+   "low": 317,
+   "last": 317,
+   "reference": 325,
+   "var_pct": -2.4615384615,
+   "volume_mad": 3042344.45,
+   "quantity": 9595,
+   "trades": 93,
+   "capitalisation_mad": 6998912396,
+   "shares": 22078588
+  },
+  {
+   "ticker": "AFI",
+   "status": "T",
+   "open": 326,
+   "high": 326,
+   "low": 323.15,
+   "last": 323.15,
+   "reference": 323.1,
+   "var_pct": 0.0154750851,
+   "volume_mad": 11650.5,
+   "quantity": 36,
+   "trades": 4,
+   "capitalisation_mad": 94198225,
+   "shares": 291500
+  },
+  {
+   "ticker": "AFM",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 1239,
+   "reference": 1239,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 1239000000,
+   "shares": 1000000
+  },
+  {
+   "ticker": "AGM",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 6700,
+   "reference": 6700,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 1340000000,
+   "shares": 200000
+  },
+  {
+   "ticker": "AKT",
+   "status": "T",
+   "open": 980,
+   "high": 990,
+   "low": 976.2,
+   "last": 976.2,
+   "reference": 982,
+   "var_pct": -0.5906313646,
+   "volume_mad": 5835187.4,
+   "quantity": 5940,
+   "trades": 171,
+   "capitalisation_mad": 13822217873.4,
+   "shares": 14159207
+  },
+  {
+   "ticker": "ALM",
+   "status": "T",
+   "open": 1834,
+   "high": 1834,
+   "low": 1834,
+   "last": 1834,
+   "reference": 1830,
+   "var_pct": 0.218579235,
+   "volume_mad": 36680,
+   "quantity": 20,
+   "trades": 4,
+   "capitalisation_mad": 854559636,
+   "shares": 465954
+  },
+  {
+   "ticker": "ARD",
+   "status": "T",
+   "open": 421,
+   "high": 429,
+   "low": 421,
+   "last": 425,
+   "reference": 420,
+   "var_pct": 1.1904761905,
+   "volume_mad": 6408229.75,
+   "quantity": 15078,
+   "trades": 17,
+   "capitalisation_mad": 5341455250,
+   "shares": 12568130
+  },
+  {
+   "ticker": "ATH",
+   "status": "T",
+   "open": 56.05,
+   "high": 58.5,
+   "low": 55,
+   "last": 56.99,
+   "reference": 57,
+   "var_pct": -0.0175438596,
+   "volume_mad": 379522.35,
+   "quantity": 6692,
+   "trades": 61,
+   "capitalisation_mad": 3085471540.22,
+   "shares": 54140578
+  },
+  {
+   "ticker": "ATL",
+   "status": "T",
+   "open": 113.7,
+   "high": 113.7,
+   "low": 110,
+   "last": 110,
+   "reference": 111.1,
+   "var_pct": -0.9900990099,
+   "volume_mad": 21479445.45,
+   "quantity": 195236,
+   "trades": 141,
+   "capitalisation_mad": 6631195450,
+   "shares": 60283595
+  },
+  {
+   "ticker": "ATW",
+   "status": "T",
+   "open": 663.5,
+   "high": 669.5,
+   "low": 661.1,
+   "last": 665,
+   "reference": 668.1,
+   "var_pct": -0.4640023949,
+   "volume_mad": 75385689.6,
+   "quantity": 113460,
+   "trades": 94,
+   "capitalisation_mad": 143068657935,
+   "shares": 215140839
+  },
+  {
+   "ticker": "BAL",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 199,
+   "reference": 199,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 347056000,
+   "shares": 1744000
+  },
+  {
+   "ticker": "BCI",
+   "status": "S",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 620,
+   "reference": 620,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 8233157320,
+   "shares": 13279286
+  },
+  {
+   "ticker": "BCP",
+   "status": "T",
+   "open": 244,
+   "high": 245,
+   "low": 241.4,
+   "last": 243,
+   "reference": 243.9,
+   "var_pct": -0.36900369,
+   "volume_mad": 29799254.2,
+   "quantity": 123086,
+   "trades": 63,
+   "capitalisation_mad": 49404930939,
+   "shares": 203312473
+  },
+  {
+   "ticker": "BOA",
+   "status": "T",
+   "open": 180,
+   "high": 180,
+   "low": 170,
+   "last": 179.9,
+   "reference": 179.7,
+   "var_pct": 0.1112966055,
+   "volume_mad": 14859484.05,
+   "quantity": 83244,
+   "trades": 144,
+   "capitalisation_mad": 40550308228.5,
+   "shares": 225404715
+  },
+  {
+   "ticker": "CAP",
+   "status": "T",
+   "open": 205,
+   "high": 208,
+   "low": 200,
+   "last": 200,
+   "reference": 205,
+   "var_pct": -2.4390243902,
+   "volume_mad": 2444440.1,
+   "quantity": 12187,
+   "trades": 119,
+   "capitalisation_mad": 4910618000,
+   "shares": 24553090
+  },
+  {
+   "ticker": "CDM",
+   "status": "T",
+   "open": 907,
+   "high": 907,
+   "low": 903,
+   "last": 905,
+   "reference": 905,
+   "var_pct": 0,
+   "volume_mad": 10564035.2,
+   "quantity": 11673,
+   "trades": 32,
+   "capitalisation_mad": 10521981595,
+   "shares": 11626499
+  },
+  {
+   "ticker": "CFG",
+   "status": "T",
+   "open": 187,
+   "high": 190,
+   "low": 185,
+   "last": 190,
+   "reference": 190,
+   "var_pct": 0,
+   "volume_mad": 6888096.65,
+   "quantity": 36524,
+   "trades": 67,
+   "capitalisation_mad": 6651512400,
+   "shares": 35007960
+  },
+  {
+   "ticker": "CIH",
+   "status": "T",
+   "open": 303.2,
+   "high": 307.95,
+   "low": 303.2,
+   "last": 305,
+   "reference": 305,
+   "var_pct": 0,
+   "volume_mad": 6210263.1,
+   "quantity": 20362,
+   "trades": 31,
+   "capitalisation_mad": 11785608090,
+   "shares": 38641338
+  },
+  {
+   "ticker": "CMA",
+   "status": "T",
+   "open": 1275,
+   "high": 1298,
+   "low": 1270,
+   "last": 1270,
+   "reference": 1275,
+   "var_pct": -0.3921568627,
+   "volume_mad": 15998957,
+   "quantity": 12581,
+   "trades": 66,
+   "capitalisation_mad": 18333725080,
+   "shares": 14436004
+  },
+  {
+   "ticker": "CMG",
+   "status": "T",
+   "open": 247,
+   "high": 250,
+   "low": 240,
+   "last": 243,
+   "reference": 246.5,
+   "var_pct": -1.4198782961,
+   "volume_mad": 8460192.05,
+   "quantity": 34829,
+   "trades": 135,
+   "capitalisation_mad": 4131218700,
+   "shares": 17000900
+  },
+  {
+   "ticker": "CMT",
+   "status": "T",
+   "open": 3990,
+   "high": 3990,
+   "low": 3840,
+   "last": 3935,
+   "reference": 3998,
+   "var_pct": -1.5757878939,
+   "volume_mad": 4949827,
+   "quantity": 1259,
+   "trades": 51,
+   "capitalisation_mad": 6615651855,
+   "shares": 1681233
+  },
+  {
+   "ticker": "COL",
+   "status": "T",
+   "open": 69,
+   "high": 70,
+   "low": 68.2,
+   "last": 69,
+   "reference": 69.99,
+   "var_pct": -1.414487784,
+   "volume_mad": 42538.59,
+   "quantity": 618,
+   "trades": 16,
+   "capitalisation_mad": 1112115159,
+   "shares": 16117611
+  },
+  {
+   "ticker": "CRS",
+   "status": "T",
+   "open": 17.6,
+   "high": 18,
+   "low": 17.07,
+   "last": 18,
+   "reference": 17.95,
+   "var_pct": 0.278551532,
+   "volume_mad": 113722.23,
+   "quantity": 6437,
+   "trades": 62,
+   "capitalisation_mad": 94770000,
+   "shares": 5265000
+  },
+  {
+   "ticker": "CSR",
+   "status": "T",
+   "open": 170,
+   "high": 170,
+   "low": 167,
+   "last": 167,
+   "reference": 168.6,
+   "var_pct": -0.9489916963,
+   "volume_mad": 6233289.8,
+   "quantity": 37289,
+   "trades": 145,
+   "capitalisation_mad": 15779352881,
+   "shares": 94487143
+  },
+  {
+   "ticker": "CTM",
+   "status": "T",
+   "open": 775.4,
+   "high": 785,
+   "low": 752,
+   "last": 770,
+   "reference": 752.1,
+   "var_pct": 2.3800026592,
+   "volume_mad": 25949.3,
+   "quantity": 34,
+   "trades": 11,
+   "capitalisation_mad": 944003060,
+   "shares": 1225978
+  },
+  {
+   "ticker": "DHO",
+   "status": "T",
+   "open": 43.2,
+   "high": 44.5,
+   "low": 43,
+   "last": 43,
+   "reference": 44.78,
+   "var_pct": -3.9749888343,
+   "volume_mad": 644540.91,
+   "quantity": 14978,
+   "trades": 108,
+   "capitalisation_mad": 3766800000,
+   "shares": 87600000
+  },
+  {
+   "ticker": "DIS",
+   "status": "S",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 26.25,
+   "reference": 26.25,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 27651855,
+   "shares": 1053404
+  },
+  {
+   "ticker": "DLM",
+   "status": "S",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 40,
+   "reference": 40,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 70000000,
+   "shares": 1750000
+  },
+  {
+   "ticker": "DRI",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 3742,
+   "reference": 3742,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 1116519250,
+   "shares": 298375
+  },
+  {
+   "ticker": "DWY",
+   "status": "T",
+   "open": 725,
+   "high": 740,
+   "low": 715,
+   "last": 715,
+   "reference": 740,
+   "var_pct": -3.3783783784,
+   "volume_mad": 164986.4,
+   "quantity": 230,
+   "trades": 20,
+   "capitalisation_mad": 1348319830,
+   "shares": 1885762
+  },
+  {
+   "ticker": "DYT",
+   "status": "T",
+   "open": 340.15,
+   "high": 340.5,
+   "low": 337.1,
+   "last": 337.1,
+   "reference": 340.15,
+   "var_pct": -0.8966632368,
+   "volume_mad": 435842.8,
+   "quantity": 1284,
+   "trades": 23,
+   "capitalisation_mad": 336462881,
+   "shares": 998110
+  },
+  {
+   "ticker": "EQD",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 1470,
+   "reference": 1470,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 2455267500,
+   "shares": 1670250
+  },
+  {
+   "ticker": "FBR",
+   "status": "T",
+   "open": 275,
+   "high": 289,
+   "low": 270,
+   "last": 270.1,
+   "reference": 275,
+   "var_pct": -1.7818181818,
+   "volume_mad": 265326.95,
+   "quantity": 962,
+   "trades": 33,
+   "capitalisation_mad": 388669578.4,
+   "shares": 1438984
+  },
+  {
+   "ticker": "GAZ",
+   "status": "T",
+   "open": 3694,
+   "high": 3694,
+   "low": 3600,
+   "last": 3600,
+   "reference": 3511,
+   "var_pct": 2.5348903446,
+   "volume_mad": 191078,
+   "quantity": 53,
+   "trades": 4,
+   "capitalisation_mad": 12375000000,
+   "shares": 3437500
+  },
+  {
+   "ticker": "GTM",
+   "status": "T",
+   "open": 538.7,
+   "high": 564,
+   "low": 530,
+   "last": 564,
+   "reference": 539,
+   "var_pct": 4.6382189239,
+   "volume_mad": 11009645,
+   "quantity": 19850,
+   "trades": 285,
+   "capitalisation_mad": 33840000000,
+   "shares": 60000000
+  },
+  {
+   "ticker": "HPS",
+   "status": "T",
+   "open": 521,
+   "high": 521,
+   "low": 500,
+   "last": 500,
+   "reference": 513.1,
+   "var_pct": -2.5531085558,
+   "volume_mad": 3089550.8,
+   "quantity": 6177,
+   "trades": 83,
+   "capitalisation_mad": 3703095000,
+   "shares": 7406190
+  },
+  {
+   "ticker": "IAM",
+   "status": "T",
+   "open": 86.6,
+   "high": 87.1,
+   "low": 86.5,
+   "last": 87.1,
+   "reference": 86.5,
+   "var_pct": 0.6936416185,
+   "volume_mad": 22432013.57,
+   "quantity": 258004,
+   "trades": 139,
+   "capitalisation_mad": 76569204114,
+   "shares": 879095340
+  },
+  {
+   "ticker": "IBC",
+   "status": "T",
+   "open": 44.1,
+   "high": 45,
+   "low": 44.1,
+   "last": 45,
+   "reference": 45,
+   "var_pct": 0,
+   "volume_mad": 265.5,
+   "quantity": 6,
+   "trades": 4,
+   "capitalisation_mad": 18786870,
+   "shares": 417486
+  },
+  {
+   "ticker": "IMO",
+   "status": "T",
+   "open": 91.7,
+   "high": 91.75,
+   "low": 91.5,
+   "last": 91.69,
+   "reference": 91.57,
+   "var_pct": 0.1310472862,
+   "volume_mad": 249048.29,
+   "quantity": 2718,
+   "trades": 37,
+   "capitalisation_mad": 825851830,
+   "shares": 9007000
+  },
+  {
+   "ticker": "INV",
+   "status": "T",
+   "open": 103.5,
+   "high": 106.85,
+   "low": 97.05,
+   "last": 99.99,
+   "reference": 106.7,
+   "var_pct": -6.2886597938,
+   "volume_mad": 11125.13,
+   "quantity": 111,
+   "trades": 15,
+   "capitalisation_mad": 38267772.84,
+   "shares": 382716
+  },
+  {
+   "ticker": "JET",
+   "status": "T",
+   "open": 1392,
+   "high": 1392,
+   "low": 1350,
+   "last": 1350,
+   "reference": 1375,
+   "var_pct": -1.8181818182,
+   "volume_mad": 5122603,
+   "quantity": 3786,
+   "trades": 79,
+   "capitalisation_mad": 4089854700,
+   "shares": 3029522
+  },
+  {
+   "ticker": "LBG",
+   "status": "T",
+   "open": 5020,
+   "high": 5020,
+   "low": 5020,
+   "last": 5020,
+   "reference": 5020,
+   "var_pct": 0,
+   "volume_mad": 5762960,
+   "quantity": 1148,
+   "trades": 8,
+   "capitalisation_mad": 11170157620,
+   "shares": 2225131
+  },
+  {
+   "ticker": "LES",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 250,
+   "reference": 250,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 6907877500,
+   "shares": 27631510
+  },
+  {
+   "ticker": "LHM",
+   "status": "T",
+   "open": 1596,
+   "high": 1596,
+   "low": 1552,
+   "last": 1569,
+   "reference": 1599,
+   "var_pct": -1.8761726079,
+   "volume_mad": 11630440,
+   "quantity": 7417,
+   "trades": 32,
+   "capitalisation_mad": 36763615560,
+   "shares": 23431240
+  },
+  {
+   "ticker": "LPH",
+   "status": "T",
+   "open": 316.1,
+   "high": 323,
+   "low": 316,
+   "last": 323,
+   "reference": 320,
+   "var_pct": 0.9375,
+   "volume_mad": 22971748.25,
+   "quantity": 71715,
+   "trades": 438,
+   "capitalisation_mad": 5592979175,
+   "shares": 17315725
+  },
+  {
+   "ticker": "M2M",
+   "status": "T",
+   "open": 370,
+   "high": 370,
+   "low": 370,
+   "last": 370,
+   "reference": 375,
+   "var_pct": -1.3333333333,
+   "volume_mad": 14800,
+   "quantity": 40,
+   "trades": 2,
+   "capitalisation_mad": 239677490,
+   "shares": 647777
+  },
+  {
+   "ticker": "MAB",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 881,
+   "reference": 881,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 1219464342,
+   "shares": 1384182
+  },
+  {
+   "ticker": "MDP",
+   "status": "T",
+   "open": 22.4,
+   "high": 22.4,
+   "low": 21,
+   "last": 21.83,
+   "reference": 20.4,
+   "var_pct": 7.0098039216,
+   "volume_mad": 35044.58,
+   "quantity": 1568,
+   "trades": 24,
+   "capitalisation_mad": 104430856.09,
+   "shares": 4783823
+  },
+  {
+   "ticker": "MIC",
+   "status": "T",
+   "open": 730,
+   "high": 730,
+   "low": 706,
+   "last": 730,
+   "reference": 730,
+   "var_pct": 0,
+   "volume_mad": 128480.4,
+   "quantity": 177,
+   "trades": 13,
+   "capitalisation_mad": 1226400000,
+   "shares": 1680000
+  },
+  {
+   "ticker": "MLE",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 356,
+   "reference": 356,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 988529408,
+   "shares": 2776768
+  },
+  {
+   "ticker": "MNG",
+   "status": "T",
+   "open": 1170,
+   "high": 1178,
+   "low": 1130,
+   "last": 1166,
+   "reference": 1150,
+   "var_pct": 1.3913043478,
+   "volume_mad": 24615734,
+   "quantity": 21180,
+   "trades": 236,
+   "capitalisation_mad": 138342122160,
+   "shares": 118646760
+  },
+  {
+   "ticker": "MOX",
+   "status": "T",
+   "open": 333.15,
+   "high": 359.35,
+   "low": 333.15,
+   "last": 348.6,
+   "reference": 350,
+   "var_pct": -0.4,
+   "volume_mad": 6084.9,
+   "quantity": 18,
+   "trades": 5,
+   "capitalisation_mad": 283237500,
+   "shares": 812500
+  },
+  {
+   "ticker": "MSA",
+   "status": "T",
+   "open": 765,
+   "high": 779,
+   "low": 759,
+   "last": 759,
+   "reference": 758.1,
+   "var_pct": 0.1187178472,
+   "volume_mad": 16532716.5,
+   "quantity": 21740,
+   "trades": 85,
+   "capitalisation_mad": 55707260400,
+   "shares": 73395600
+  },
+  {
+   "ticker": "MUT",
+   "status": "T",
+   "open": 220.1,
+   "high": 225.95,
+   "low": 220.1,
+   "last": 221.6,
+   "reference": 223,
+   "var_pct": -0.6278026906,
+   "volume_mad": 1702350.35,
+   "quantity": 7674,
+   "trades": 42,
+   "capitalisation_mad": 2049076919.2,
+   "shares": 9246737
+  },
+  {
+   "ticker": "NEJ",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 6041,
+   "reference": 6041,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 6181537824,
+   "shares": 1023264
+  },
+  {
+   "ticker": "NKL",
+   "status": "T",
+   "open": 44.95,
+   "high": 44.95,
+   "low": 43.5,
+   "last": 43.5,
+   "reference": 44.03,
+   "var_pct": -1.2037247331,
+   "volume_mad": 62500.65,
+   "quantity": 1424,
+   "trades": 46,
+   "capitalisation_mad": 1305000000,
+   "shares": 30000000
+  },
+  {
+   "ticker": "NRJ",
+   "status": "T",
+   "open": 203.3,
+   "high": 204.5,
+   "low": 202.05,
+   "last": 202.25,
+   "reference": 205,
+   "var_pct": -1.3414634146,
+   "volume_mad": 1038848.85,
+   "quantity": 5122,
+   "trades": 74,
+   "capitalisation_mad": 2654531250,
+   "shares": 13125000
+  },
+  {
+   "ticker": "OUL",
+   "status": "T",
+   "open": 1275,
+   "high": 1275,
+   "low": 1275,
+   "last": 1275,
+   "reference": 1204,
+   "var_pct": 5.8970099668,
+   "volume_mad": 126225,
+   "quantity": 99,
+   "trades": 8,
+   "capitalisation_mad": 2524500000,
+   "shares": 1980000
+  },
+  {
+   "ticker": "PRO",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 1465,
+   "reference": 1465,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 1465000000,
+   "shares": 1000000
+  },
+  {
+   "ticker": "RDS",
+   "status": "T",
+   "open": 161.5,
+   "high": 161.5,
+   "low": 157.95,
+   "last": 160,
+   "reference": 160,
+   "var_pct": 0,
+   "volume_mad": 20984572,
+   "quantity": 132385,
+   "trades": 103,
+   "capitalisation_mad": 4193416000,
+   "shares": 26208850
+  },
+  {
+   "ticker": "REB",
+   "status": "T",
+   "open": 83,
+   "high": 83,
+   "low": 83,
+   "last": 83,
+   "reference": 82.73,
+   "var_pct": 0.3263628672,
+   "volume_mad": 83,
+   "quantity": 1,
+   "trades": 1,
+   "capitalisation_mad": 14645848,
+   "shares": 176456
+  },
+  {
+   "ticker": "RIS",
+   "status": "T",
+   "open": 292.1,
+   "high": 295,
+   "low": 285.05,
+   "last": 287,
+   "reference": 292.05,
+   "var_pct": -1.7291559664,
+   "volume_mad": 3334979,
+   "quantity": 11550,
+   "trades": 131,
+   "capitalisation_mad": 4595481884,
+   "shares": 16012132
+  },
+  {
+   "ticker": "S2M",
+   "status": "T",
+   "open": 412.05,
+   "high": 413,
+   "low": 401.35,
+   "last": 401.35,
+   "reference": 412,
+   "var_pct": -2.5849514563,
+   "volume_mad": 47995.85,
+   "quantity": 119,
+   "trades": 14,
+   "capitalisation_mad": 325924294.5,
+   "shares": 812070
+  },
+  {
+   "ticker": "SAH",
+   "status": "T",
+   "open": 3200,
+   "high": 3200,
+   "low": 3200,
+   "last": 3200,
+   "reference": 3200,
+   "var_pct": 0,
+   "volume_mad": 6400,
+   "quantity": 2,
+   "trades": 1,
+   "capitalisation_mad": 17093996800,
+   "shares": 5341874
+  },
+  {
+   "ticker": "SAM",
+   "status": "S",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 127.8,
+   "reference": 127.8,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 1520777187,
+   "shares": 11899665
+  },
+  {
+   "ticker": "SBM",
+   "status": "T",
+   "open": 1883,
+   "high": 1929,
+   "low": 1855,
+   "last": 1856,
+   "reference": 1941,
+   "var_pct": -4.3791859866,
+   "volume_mad": 76276,
+   "quantity": 41,
+   "trades": 8,
+   "capitalisation_mad": 5251835968,
+   "shares": 2829653
+  },
+  {
+   "ticker": "SID",
+   "status": "T",
+   "open": 1790,
+   "high": 1800,
+   "low": 1760,
+   "last": 1780,
+   "reference": 1770,
+   "var_pct": 0.5649717514,
+   "volume_mad": 14607731,
+   "quantity": 8252,
+   "trades": 45,
+   "capitalisation_mad": 6942000000,
+   "shares": 3900000
+  },
+  {
+   "ticker": "SLF",
+   "status": "T",
+   "open": 418,
+   "high": 418,
+   "low": 406,
+   "last": 406,
+   "reference": 418,
+   "var_pct": -2.8708133971,
+   "volume_mad": 311080,
+   "quantity": 766,
+   "trades": 3,
+   "capitalisation_mad": 1268392314,
+   "shares": 3124119
+  },
+  {
+   "ticker": "SMI",
+   "status": "T",
+   "open": 3460,
+   "high": 3460,
+   "low": 3125,
+   "last": 3125,
+   "reference": 3472,
+   "var_pct": -9.9942396313,
+   "volume_mad": 5924074,
+   "quantity": 1843,
+   "trades": 293,
+   "capitalisation_mad": 5140906250,
+   "shares": 1645090
+  },
+  {
+   "ticker": "SNA",
+   "status": "T",
+   "open": 41.21,
+   "high": 41.95,
+   "low": 41.2,
+   "last": 41.55,
+   "reference": 42.47,
+   "var_pct": -2.1662349894,
+   "volume_mad": 187450.79,
+   "quantity": 4517,
+   "trades": 60,
+   "capitalisation_mad": 735233482.5,
+   "shares": 17695150
+  },
+  {
+   "ticker": "SNP",
+   "status": "T",
+   "open": 230,
+   "high": 240,
+   "low": 230,
+   "last": 240,
+   "reference": 224.3,
+   "var_pct": 6.9995541685,
+   "volume_mad": 121390,
+   "quantity": 506,
+   "trades": 16,
+   "capitalisation_mad": 576000000,
+   "shares": 2400000
+  },
+  {
+   "ticker": "SOT",
+   "status": "T",
+   "open": 308.9,
+   "high": 310,
+   "low": 300,
+   "last": 309,
+   "reference": 311.95,
+   "var_pct": -0.9456643693,
+   "volume_mad": 2065368.15,
+   "quantity": 6685,
+   "trades": 21,
+   "capitalisation_mad": 11837635500,
+   "shares": 38309500
+  },
+  {
+   "ticker": "SRM",
+   "status": "T",
+   "open": 416.1,
+   "high": 416.1,
+   "low": 416.1,
+   "last": 416.1,
+   "reference": 420,
+   "var_pct": -0.9285714286,
+   "volume_mad": 416.1,
+   "quantity": 1,
+   "trades": 1,
+   "capitalisation_mad": 133152000,
+   "shares": 320000
+  },
+  {
+   "ticker": "STR",
+   "status": "T",
+   "open": 121,
+   "high": 124.45,
+   "low": 120,
+   "last": 124.45,
+   "reference": 121,
+   "var_pct": 2.8512396694,
+   "volume_mad": 15305.75,
+   "quantity": 126,
+   "trades": 17,
+   "capitalisation_mad": 155377691.75,
+   "shares": 1248515
+  },
+  {
+   "ticker": "T2S",
+   "status": "T",
+   "open": 186.5,
+   "high": 188,
+   "low": 180,
+   "last": 182.3,
+   "reference": 188,
+   "var_pct": -3.0319148936,
+   "volume_mad": 2610413.7,
+   "quantity": 14298,
+   "trades": 302,
+   "capitalisation_mad": 4117084711.4,
+   "shares": 22584118
+  },
+  {
+   "ticker": "TGC",
+   "status": "T",
+   "open": 575,
+   "high": 585,
+   "low": 573,
+   "last": 585,
+   "reference": 575,
+   "var_pct": 1.7391304348,
+   "volume_mad": 11238926.9,
+   "quantity": 19282,
+   "trades": 171,
+   "capitalisation_mad": 20284484220,
+   "shares": 34674332
+  },
+  {
+   "ticker": "TMA",
+   "status": "T",
+   "open": 1230,
+   "high": 1244,
+   "low": 1186,
+   "last": 1186,
+   "reference": 1230,
+   "var_pct": -3.5772357724,
+   "volume_mad": 648581,
+   "quantity": 542,
+   "trades": 82,
+   "capitalisation_mad": 10626560000,
+   "shares": 8960000
+  },
+  {
+   "ticker": "TQM",
+   "status": "T",
+   "open": 1400,
+   "high": 1425,
+   "low": 1380,
+   "last": 1399,
+   "reference": 1399,
+   "var_pct": 0,
+   "volume_mad": 6090862,
+   "quantity": 4355,
+   "trades": 59,
+   "capitalisation_mad": 33000370258,
+   "shares": 23588542
+  },
+  {
+   "ticker": "UMR",
+   "status": "NT",
+   "open": null,
+   "high": null,
+   "low": null,
+   "last": 187.5,
+   "reference": 187.5,
+   "var_pct": null,
+   "volume_mad": null,
+   "quantity": null,
+   "trades": 0,
+   "capitalisation_mad": 2140102500,
+   "shares": 11413880
+  },
+  {
+   "ticker": "VCN",
+   "status": "T",
+   "open": 276,
+   "high": 278.9,
+   "low": 270,
+   "last": 270,
+   "reference": 276,
+   "var_pct": -2.1739130435,
+   "volume_mad": 4634457.15,
+   "quantity": 17022,
+   "trades": 243,
+   "capitalisation_mad": 2769889500,
+   "shares": 10258850
+  },
+  {
+   "ticker": "WAA",
+   "status": "T",
+   "open": 5075,
+   "high": 5075,
+   "low": 4952,
+   "last": 4952,
+   "reference": 4928,
+   "var_pct": 0.487012987,
+   "volume_mad": 1525398,
+   "quantity": 306,
+   "trades": 6,
+   "capitalisation_mad": 17332000000,
+   "shares": 3500000
+  },
+  {
+   "ticker": "ZDJ",
+   "status": "T",
+   "open": 250,
+   "high": 250,
+   "low": 250,
+   "last": 250,
+   "reference": 240,
+   "var_pct": 4.1666666667,
+   "volume_mad": 3000,
+   "quantity": 12,
+   "trades": 4,
+   "capitalisation_mad": 143212250,
+   "shares": 572849
+  }
+ ],
+ "fingerprint": "e535d98cc6715e47",
+ "same_prices_as_previous_session": false,
+ "fetched_at_utc": "2026-12-18T20:39:58+00:00"
+}
